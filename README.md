@@ -1,5 +1,7 @@
 # Kimi K2.5 Coding Agent
 
+[![Buy Me a Coffee](https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png)](https://buymeacoffee.com/goofoo)
+
 **Spawn Kimi K2.5 sub-agents for coding tasks.**
 
 A powerful coding agent skill for OpenClaw that leverages Kimi K2.5's 256K context window and excellent code understanding capabilities.
